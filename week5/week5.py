@@ -172,7 +172,7 @@ name = "a"
 
 
 start_string = time.perf_counter()
-for i in range(1000000): 
+for i in range(10000): 
   name += str(i)
 string_time = time.perf_counter() - start_string
 
@@ -180,7 +180,7 @@ string_time = time.perf_counter() - start_string
 name = ["a"]
 
 start_string_list = time.perf_counter()
-for i in range(1000000): 
+for i in range(10000): 
   name.append(str(i))
 name = "".join(name)
 string_list_time = time.perf_counter() - start_string_list
