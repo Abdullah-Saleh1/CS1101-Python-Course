@@ -13,11 +13,11 @@
 
 | الأسبوع | المحاور الرئيسية | مجلد الأكواد | رابط الفيديو |
 | :--- | :--- | :--- | :--- |
-| **Week 1** | Variables, Data Types, Arithmetic Operators | [`week-01-basics`](week-01-basics/) | [مشاهدة الحلقة](#) |
-| **Week 2** | Comparison & Logical Operators, `if / elif / else`, Nested If | [`week-02-conditionals-operators`](week-02-conditionals-operators/) | [مشاهدة الحلقة](#) |
-| **Week 3** | For Loop, While Loop, Nested Loop, `break`, `continue`, `pass` | [`week-03-loops`](week-03-loops/) | [مشاهدة الحلقة](#) |
-| **Week 4** | Functions, Parameters & Arguments, Local & Global Variables, Built-in & Lambda | [`week-04-functions`](week-04-functions/) | [مشاهدة الحلقة](#) |
-| **Week 5** | Lists & Tuples, Slicing & Indexing, Packing & Unpacking, Mutable vs Immutable | [`week-05-lists-tuples`](week-05-lists-tuples/) | [مشاهدة الحلقة](#) |
+| **Week 1** | Variables, Data Types, Arithmetic Operators | [`week1`](week1/) | [مشاهدة الحلقة](#) |
+| **Week 2** | Comparison & Logical Operators, `if / elif / else`, Nested If | [`week2`](week2/) | [مشاهدة الحلقة](#) |
+| **Week 3** | For Loop, While Loop, Nested Loop, `break`, `continue`, `pass` | [`week3`](week3/) | [مشاهدة الحلقة](#) |
+| **Week 4** | Functions, Parameters & Arguments, Local & Global Variables, Built-in & Lambda | [`week4`](week4/) | [مشاهدة الحلقة](#) |
+| **Week 5** | Lists & Tuples, Slicing & Indexing, Packing & Unpacking, Mutable vs Immutable | [`week5`](week5/) | [مشاهدة الحلقة](#) |
 
 > يتم تحديث هذا الجدول وإضافة مجلدات الأسابيع الجديدة فور نشر كل حلقة جديدة.
 
