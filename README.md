@@ -19,6 +19,7 @@
 | **Week 4** | Functions, Parameters & Arguments, Local & Global Variables, Built-in & Lambda | [`week4`](week4/) | [مشاهدة الحلقة](#) |
 | **Week 5** | Lists & Tuples, Slicing & Indexing, Packing & Unpacking, Mutable vs Immutable | [`week5`](week5/) | [مشاهدة الحلقة](#) |
 | **Week 6** | Dictionaries, Nested Dictionaries, Sets & Operations | [`week6`](week6/) | [مشاهدة الحلقة](#) |
+| **Week 7** | Strings & Methods, File Handling, Exception Handling | [`week7`](week7/) | [مشاهدة الحلقة](#) |
 
 > يتم تحديث هذا الجدول وإضافة مجلدات الأسابيع الجديدة فور نشر كل حلقة جديدة.
 
